@@ -1,0 +1,10 @@
+backend/.vs/
+backend/Jubo.Api/bin/
+backend/Jubo.Api/obj/
+backend/Jubo.Entities/obj/
+backend/Jubo.Models/bin/
+backend/Jubo.Models/obj/
+backend/Jubo.Repositories/bin/
+backend/Jubo.Repositories/obj/
+backend/Jubo.Services/bin/
+backend/Jubo.Services/obj/
